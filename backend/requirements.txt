@@ -1,0 +1,10 @@
+flask
+flask-cors
+sqlalchemy
+alembic
+pydantic
+python-dotenv
+pyjwt
+passlib[bcrypt]
+bcrypt<4
+requests
